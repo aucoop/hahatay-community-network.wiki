@@ -1,0 +1,59 @@
+
+## Master Node Router
+### Install Dependencies for Mesh Networks
+
+* Remove package `wpad-basic-wolfssl`
+* Install package `wpad-mesh-openssl`
+  * Please, be connected via ethermet because uninstalling/installing this package disconects wifi
+* Perform a reboot in order to apply changes
+
+### Configure the Mesh
+
+* Remove all previous APs Networks. You should leave only `radio0` and `radio1`.
+* Click on `Add` button on the `MediaTek MT76x8 802.11bgn` (usually `radio0`) in order to deploy the mesh network in the 2.4GHz band.
+* Select `802.11s` and `WPA3_SAE` encryption. Set a password and click Save and Apply.
+
+## Dumb Access Point Router
+
+* Go to *Interfaces > LAN* and set `DHCP Client` on the protocol. Click *Save* and *Save and Apply*.
+  * Click on the red option that says *Keep settings* the blue option for some reason failed to me.
+
+### Remove Unnecessary Stuff
+
+Since we are configuring a dumb AP, we don't need router capabilities. In order to do so, we will disable some services:
+
+----
+
+**For some reason, when disabling services, the AP hangs and does not work. Avoiding this step for now**
+
+----
+
+* Connect LAN ports of the routers to each other.
+* Check the new IP address of the dumb AP in the *Overview > Status > Active DHCP Leases*
+* Delete *WAN* and *WAN6* interfaces we will not use.
+* If watching the video, skip the setting up of WAN as LAN port. I believe that's not supported in the `Linksys 2500v4` router.
+* Go to *Network > Firewall* and delete all zones. (`lan -> wan` and `wan ->` by default).
+
+### Install Dependencies for Mesh Networks
+
+* Remove package `wpad-basic-wolfssl`
+* Install package `wpad-mesh-openssl`
+  * Please, be connected via ethermet because uninstalling/installing this package disconects wifi
+* Perform a reboot in order to apply changes
+
+### Configure the Mesh
+
+* Remove all previous APs Networks. You should leave only `radio0` and `radio1`.
+* Click on `Add` button on the `MediaTek MT76x8 802.11bgn` (usually `radio0`) in order to deploy the mesh network in the 2.4GHz band.
+* **Make sure you are in the same band and channel than the Master Node**
+* Select `802.11s` and `WPA3_SAE` encryption. Set a password and click Save and Apply.
+
+### Add new AP into the Mesh Network
+
+* For this router, it looks like both Master and AP need to be rebooted in order to properly see each other
+
+* Now go to *Network > Diagnostics* and make sure that from the AP you can ping `192.168.1.1` and `openwrt.org`.
+
+## Turn Both Devices into Wifi AP's
+
+* Go to *Network > Wireless*, select the 2.4 GHz band again and add an Access Point network with the desired user and password. **Make sure it is in a different channel than the mesh network**
