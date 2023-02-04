@@ -1,1 +1,0 @@
-Pages for technical aspects of the comunitarian network
