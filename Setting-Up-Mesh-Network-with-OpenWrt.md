@@ -1,3 +1,5 @@
+Very good Tutorial to understand and deploy mesh networks with OpenWrt: [Video](https://www.youtube.com/watch?v=vVoZppb_FR0). Very recommended to understand what is a mesh network and how to deploy them.
+  * **[UNTESTED]** Repo for automating steps shown in the video by using bash scripts: [Github repo](https://github.com/onemarcfifty/openwrt-mesh) 
 
 ## Master Node Router
 ### Install Dependencies for Mesh Networks
