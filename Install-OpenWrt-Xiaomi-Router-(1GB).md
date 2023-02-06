@@ -28,8 +28,12 @@ python3 remote_command_execution_vulnerability.py
 ```
 
 
-# Access the router 
+# Accessing the router 
 
-Run curl --insecure link_to_snapshot > /tmp/sysupgrade.bin
+```
+telnet 192.168.31.1
+```
+
+curl --insecure link_to_snapshot > /tmp/sysupgrade.bin
 
 Make sure is snapshot image and not initramfs
