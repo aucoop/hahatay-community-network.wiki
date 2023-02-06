@@ -8,6 +8,7 @@ Wireguard conf file `wg0.conf`:
 
 ```bash
 sudo su
+apt install wireguard
 ```
 
 ```bash
