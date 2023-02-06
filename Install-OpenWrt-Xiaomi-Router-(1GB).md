@@ -14,7 +14,9 @@ pip install -r requirements.txt
 
 Even though the default method of installation is the normal `pip install` command, I had to run the following due to connectivity issues:
 
-``` pip3 install -r requirements.txt --default-timeout=100 ```
+``` 
+pip3 install -r requirements.txt --default-timeout=100
+```
 
 
 # Running the exploit
