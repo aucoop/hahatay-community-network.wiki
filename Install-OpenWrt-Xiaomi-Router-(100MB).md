@@ -1,6 +1,6 @@
 Visit this link to get to the documentation for [OpenWRT Xiaomi 100MB](https://openwrt.org/inbox/toh/xiaomi/r4ac), and this link for going to the [Repo Exploit OpenWRT](https://github.com/acecilia/OpenWRTInvasion)
 
-**> IMPORTANT: Connect through Ethernet, as OpenWRT installation will disable WiFi per default**
+> IMPORTANT: Connect through Ethernet, as OpenWRT installation will disable WiFi per default
 
 **> IMPORTANT: Make sure the snapshot used to update the firmware is image and not initramfs. You will be able to see that by getting into the Xiaomi **
 
