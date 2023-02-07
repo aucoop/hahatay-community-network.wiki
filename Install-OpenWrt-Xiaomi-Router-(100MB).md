@@ -62,6 +62,25 @@ mtd -r write /tmp/sysupgrade.bin OS1
 ssh root@192.168.1.1
 ```
 
+Install the required packages as a basic installation.
+
+```
+opkg update
+opkg install luci
+Now you can open LuCI interface.
+```
+
+Install the required packages for SSL encryption
+
+```
+opkg update
+opkg install luci-ssl
+/etc/init.d/uhttpd restart
+```
+
+Reload LuCI interface and verify that you are using HTTPS.
+
+
 
 
 
