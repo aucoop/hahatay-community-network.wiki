@@ -2,7 +2,7 @@
 
 [Repo Exploit OpenWRT](https://github.com/acecilia/OpenWRTInvasion)
 
-> Hola
+**> Hola**
 
 # Setting up default configuration of router
 Make sure router is in default state (after configuring it initially). I followed this manual here https://manuals.plus/xiaomi/router-4a-gigabit-edition-manual. Make sure router is using default IP 192.168.31.1. I stetted up region as Spain because Senegal was not available, and you also need to accept Terms and Conditions (as always).
