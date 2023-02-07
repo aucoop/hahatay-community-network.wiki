@@ -1,6 +1,6 @@
 Visit this link to get to the documentation for [OpenWRT Xiaomi 100MB](https://openwrt.org/inbox/toh/xiaomi/r4ac), and this link for going to the [Repo Exploit OpenWRT](https://github.com/acecilia/OpenWRTInvasion)
 
-> IMPORTANT: Connect through Ethernet, as OpenWRT installation will disable WiFi per default
+> **IMPORTANT**: Connect through Ethernet, as OpenWRT installation will disable WiFi per default
 
 > **IMPORTANT**: Make sure the snapshot used to update the firmware is image and not initramfs. You will be able to see that by getting into the Xiaomi 
 
@@ -21,7 +21,7 @@ pip3 install -r requirements.txt --default-timeout=100
 ```
 
 
-# Running the exploit
+# Running the exploit and accessing the router
 
 When I ran the exploit, the prompts were different as per other users in Github. For example, I was not asked for the Stok value, but only the IP.
 
@@ -29,13 +29,39 @@ When I ran the exploit, the prompts were different as per other users in Github.
 python3 remote_command_execution_vulnerability.py
 ```
 
-
-# Accessing the router 
-
+Easiest way to get into the server will be:
 ```
 telnet 192.168.31.1
 ```
 
-curl --insecure link_to_snapshot > /tmp/sysupgrade.bin
+# Installing new firmware
+
+Download the firmware version for that Router model. 
+ 
+> **IMPORTANT**: Make sure the snapshot used to update the firmware is image and not initramfs. You will be able to see that by getting into the Xiaomi
+
+```
+curl --insecure [link_to_snapshot] > /tmp/sysupgrade.bin
+```
+
+We used the following link (https://downloads.openwrt.org/snapshots/targets/ramips/mt76x8/openwrt-ramips-mt76x8-xiaomi_mi-router-4a-100m-intl-squashfs-sysupgrade.bin) and it worked. If it does not work for you, read the documentation to make sure you use the correct link. As said in the beginning, the image has to be a sys-upgrade image. 
+
+```
+curl --insecure https://downloads.openwrt.org/snapshots/targets/ramips/mt76x8/openwrt-ramips-mt76x8-xiaomi_mi-router-4a-100m-intl-squashfs-sysupgrade.bin > /tmp/sysupgrade.bin
+```
+
+Install and reboot
+
+```
+mtd -r write /tmp/sysupgrade.bin OS1
+```
+
+# Get through SSH to router and install LuCI
+
+```
+ssh root@192.168.1.1
+```
+
+
 
 
