@@ -2,7 +2,7 @@ Visit this link to get to the documentation for [OpenWRT Xiaomi 100MB](https://o
 
 > IMPORTANT: Connect through Ethernet, as OpenWRT installation will disable WiFi per default
 
-**> IMPORTANT: Make sure the snapshot used to update the firmware is image and not initramfs. You will be able to see that by getting into the Xiaomi **
+> **IMPORTANT**: Make sure the snapshot used to update the firmware is image and not initramfs. You will be able to see that by getting into the Xiaomi 
 
 # Setting up default configuration of router
 Make sure router is in default state (after configuring it initially). I followed this manual here https://manuals.plus/xiaomi/router-4a-gigabit-edition-manual. Make sure router is using default IP 192.168.31.1. I stetted up region as Spain because Senegal was not available, and you also need to accept Terms and Conditions (as always).
