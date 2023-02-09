@@ -27,6 +27,7 @@ sudo screen /dev/ttyUSB0 115200,cs8,-parenb,-cstopb,-hupcl
 
 The quickest way to get the serial console is to cut 5 pins, and make it fit the five holes of the PCB, like in the picture:
 
+![IMG_0042](https://user-images.githubusercontent.com/88035629/217823246-e60c882c-1fd6-4022-8443-8e3259bdeef3.jpg)
 ![IMG_0068](https://user-images.githubusercontent.com/88035629/217814419-811ddd96-937d-4c0f-82e7-3a2651c02dbe.jpg)
 
 There is no need to connect the VCC pin, it is better to power the router though the power supplier port.
@@ -43,7 +44,7 @@ Next step is to verify that we can see the bootloader. Then, we will try to stop
 
 Now, in order to install OpenWrtm, you need to follow instructions from `E5400`. Let's see them step by step:
 
-If windows:
+* If windows:
 connect the serial port to windows though PuTTY ([link
 (https://www.putty.org))
 
@@ -52,4 +53,27 @@ Select Serial Communication, the COM port, check at device administrator. And th
 <img width="446" alt="Captura de pantalla 2023-02-09 a les 12 51 28" src="https://user-images.githubusercontent.com/88035629/217818349-9e36d62c-5540-467d-b581-b82d51dc3bfc.png">
 
 > _As is specified in ([link](https://openwrt.org/toh/linksys/e5400)) in the serial section, the real value of the baud rate is close to 119050._
+*If Linux
+Connect to UART, use LF as EOL (not (CRLF)*  
+With the `screen` command of the above, that shouldn't be an issue.
+2. *Set an IP address*  
+In this step, you will configure in the U-Boot the IP address of the TFTP client (the router) and the server (your computer). The client will ask fot a bootable file and the server will provide that file to the router (*openwrt-ramips...intramfs-kernel.bin*). However, before making that changes, maybe it make sense to run the `printenv` command and check which defaut values are already configured. In this documentation I'll change the addresses to make it more complete.
 
+2.1. *Press 4 During Boot*  
+Right after the router starts bouting, immediately press `4` key for stopping the proces. U-Boot will cancel the load of the OS and it will show a "prompt" indicating that you can interact with the router.
+
+2.2. Set server TFTP IP
+
+Run the following command:
+
+```bash
+setenv serverip 192.168.1.2
+```
+
+2.3. Set client IP
+
+Run the following command:
+
+```bash
+setenv ipaddr 192.168.1.1
+```
