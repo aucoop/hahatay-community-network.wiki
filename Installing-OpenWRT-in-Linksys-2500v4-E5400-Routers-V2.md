@@ -1,0 +1,55 @@
+## Getting Stuff Ready 
+
+First you will need to buy a USB - Serial adapter. I just bought a cheap one in amazon and did the job. Don't forget also to buy jumper cables and pins.
+
+![](https://user-images.githubusercontent.com/42917235/216757620-2832b290-01e6-49ff-bc4f-bcdd268d0552.png)
+
+Once having all the needed material, leave the router's case by unscreweing the screws behind. The screws are hidden behind a sticker, it took me a while to realise that.
+
+After that, cut four pins and fit them into the holes of the picture:
+
+![IMG_0041 2](https://user-images.githubusercontent.com/88035629/217812072-fa6d361e-637b-4acf-ba03-69c273ccfb52.jpg)
+
+Looking at the pcb from the top front of the device, the serial port is located on the right-hand side, in the middle of the board.
+
+Then connect only the following:
+
+*`GND` of the router on the `GND` of the USB adapter
+*`TX` of the router on the `RX` of the router
+*`RX` of the router on the `TX` of the USB adapter
+
+Now, start a serial session using screen or something similar:
+
+```bash
+sudo screen /dev/ttyUSB0 115200,cs8,-parenb,-cstopb,-hupcl
+```
+### Caveats about using the serial TTY
+
+The quickest way to get the serial console is to cut 5 pins, and make it fit the five holes of the PCB, like in the picture:
+
+![IMG_0068](https://user-images.githubusercontent.com/88035629/217814419-811ddd96-937d-4c0f-82e7-3a2651c02dbe.jpg)
+
+There is no need to connect the VCC pin, it is better to power the router though the power supplier port.
+
+Now, it's ideal to sold the pins into the PCB, but is not necessary. Just by pressing with a finger is enough to have proper serial communication.
+
+![IMG_0069](https://user-images.githubusercontent.com/88035629/217815555-34bd7209-ae6f-47be-8530-6f2044b663a5.jpg)
+
+And, do not worry. This is safe. The serial port is only used for telling the bootloader to enter in mode "TFTP Recovery". Transference of the firmware is done via the network.
+
+## Installation
+
+Next step is to verify that we can see the bootloader. Then, we will try to stop the load of the kernel by typing `4`. 
+
+Now, in order to install OpenWrtm, you need to follow instructions from `E5400`. Let's see them step by step:
+
+If windows:
+connect the serial port to windows though PuTTY ([link
+(https://www.putty.org))
+
+Select Serial Communication, the COM port, check at device administrator. And the bound rate. In our case it was as in the picture.
+
+<img width="446" alt="Captura de pantalla 2023-02-09 a les 12 51 28" src="https://user-images.githubusercontent.com/88035629/217818349-9e36d62c-5540-467d-b581-b82d51dc3bfc.png">
+
+> _As is specified in ([link](https://openwrt.org/toh/linksys/e5400)) in the serial section, the real value of the baud rate is close to 119050._
+
