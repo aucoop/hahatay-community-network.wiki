@@ -77,3 +77,52 @@ Run the following command:
 ```bash
 setenv ipaddr 192.168.1.1
 ```
+
+2.4. Indicate the name of the bootable file
+
+Run the following command:
+
+```bash
+setenv bootfile owrt.bin
+```
+
+With that we specify the name of the file that the TFTP client (the router) will ask the TFTP server of your computer. Whatever name is valid, just make sure that the name here matches the name in the file of the TFTP server.
+
+2.5. Save configuration
+
+Run the following command:
+
+```bash
+saveenv
+```
+
+2.6. Reboot the router
+
+Run the following command to start the reboot:
+
+```bash
+reset
+```
+
+3. *Load OpenWrt kernel image from TFTP.*  
+In this step is assumed that a TFTP server is running in your computer, listening to the `serverip` address you previously set, and serving the `owrt.bin` file that you have defined with the `bootfile` parameter. 
+
+3.A) To have a TFTP server up and running, see this tutorial about [setting a TFTP server with Linux][link
+(https://www.makeuseof.com/set-up-tftp-server-on-linux/)).
+
+Installation of TFTP server
+
+```bash
+sudo apt-get install tftpd-hpa
+```
+
+After installation, the TFTP service will start listening on the UDP port 69. To serve the files to other systems via the TFTP server, you need to keep in mind a few prerequisites:
+
+* Make sure that the files you want to serve are copied to the TFTP home directory or a directory below that home directory.
+* Making file permissions visible to the public.
+
+To find or change the directory of the TFTP server home directory you can look at the TFTP_DIRECTORY variable when you run the command:
+
+```bash
+cat /etc/default/tftpd-hpa
+```
