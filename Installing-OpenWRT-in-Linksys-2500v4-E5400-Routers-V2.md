@@ -44,7 +44,7 @@ Next step is to verify that we can see the bootloader. Then, we will try to stop
 
 Now, in order to install OpenWrtm, you need to follow instructions from `E5400`. Let's see them step by step:
 
-* If windows:
+* 2.A) If windows:
 connect the serial port to windows though PuTTY ([link
 (https://www.putty.org))
 
@@ -53,53 +53,44 @@ Select Serial Communication, the COM port, check at device administrator. And th
 <img width="446" alt="Captura de pantalla 2023-02-09 a les 12 51 28" src="https://user-images.githubusercontent.com/88035629/217818349-9e36d62c-5540-467d-b581-b82d51dc3bfc.png">
 
 > _As is specified in ([link](https://openwrt.org/toh/linksys/e5400)) in the serial section, the real value of the baud rate is close to 119050._
-*If Linux
+* 2.B) If Linux
 Connect to UART, use LF as EOL (not (CRLF)*  
 With the `screen` command of the above, that shouldn't be an issue.
+
 2. *Set an IP address*  
 In this step, you will configure in the U-Boot the IP address of the TFTP client (the router) and the server (your computer). The client will ask fot a bootable file and the server will provide that file to the router (*openwrt-ramips...intramfs-kernel.bin*). However, before making that changes, maybe it make sense to run the `printenv` command and check which defaut values are already configured. In this documentation I'll change the addresses to make it more complete.
 
 2.1. *Press 4 During Boot*  
 Right after the router starts bouting, immediately press `4` key for stopping the proces. U-Boot will cancel the load of the OS and it will show a "prompt" indicating that you can interact with the router.
 
-2.2. Set server TFTP IP
-
+2.2. *Set server TFTP IP*  
 Run the following command:
-
 ```bash
 setenv serverip 192.168.1.2
 ```
 
-2.3. Set client IP
-
+2.3. *Set client IP*  
 Run the following command:
-
 ```bash
 setenv ipaddr 192.168.1.1
 ```
 
-2.4. Indicate the name of the bootable file
-
+2.4. *Indicate the name of the bootable file*  
 Run the following command:
-
 ```bash
 setenv bootfile owrt.bin
 ```
 
 With that we specify the name of the file that the TFTP client (the router) will ask the TFTP server of your computer. Whatever name is valid, just make sure that the name here matches the name in the file of the TFTP server.
 
-2.5. Save configuration
-
+2.5. *Save configuration*  
 Run the following command:
-
 ```bash
 saveenv
 ```
 
-2.6. Reboot the router
-
+2.6. *Reboot the router*  
 Run the following command to start the reboot:
-
 ```bash
 reset
 ```
@@ -111,7 +102,6 @@ In this step is assumed that a TFTP server is running in your computer, listenin
 (https://www.makeuseof.com/set-up-tftp-server-on-linux/)).
 
 Installation of TFTP server
-
 ```bash
 sudo apt-get install tftpd-hpa
 ```
@@ -126,3 +116,11 @@ To find or change the directory of the TFTP server home directory you can look a
 ```bash
 cat /etc/default/tftpd-hpa
 ```
+3.1. Press `1` key during boot.  
+
+  * That will interrupt the startup process of U-Boot and start the TFTP client from the router.
+  * Now, router will ask for temporal IP addresses, but you should have already configured them via serial before. So you just need to press enter.
+
+4. *Boot into OpenWrt and perform sysupgrade with sysupgrade image*. Indicated on point 2 
+
+If everything went fine, the TFTP client from the router will obtain the file from the TFTP of your computer, will copy it into his RAM memory and will start the OS from there. 
