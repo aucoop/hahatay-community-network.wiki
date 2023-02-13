@@ -10,7 +10,7 @@ opkg remove pad-basic-wolfssl
 ```
 * Install package `wpad-mesh-openssl`
 ```bash
-opkg install pad-mesh-openssl
+opkg install wpad-mesh-openssl
 ```
 (may be you will be asked to remove this package wpad-basic-mbedtls)
   * Please, be connected via ethermet because uninstalling/installing this package disconects wifi
@@ -31,19 +31,22 @@ opkg install pad-mesh-openssl
 ## Dumb Access Point Router
 
 * Go to *Interfaces > LAN* and set `DHCP Client` on the protocol. Click *Save* and *Save and Apply*.
+![image](https://user-images.githubusercontent.com/26599092/218454682-d4cabf72-ba5c-411e-924e-9035f7b0e933.png)
+![image](https://user-images.githubusercontent.com/26599092/218455330-c5aa2833-ab86-49bc-a8db-f772afcc68fc.png)
+
   * Click on the red option that says *Keep settings* the blue option for some reason failed to me.
 
 ### Remove Unnecessary Stuff
-
-Since we are configuring a dumb AP, we don't need router capabilities. In order to do so, we will disable some services:
-
 ----
 
 **For some reason, when disabling services, the AP hangs and does not work. Avoiding this step for now**
 
 ----
+The recommended video deletes the unnecessary stuff, but we have skipped this step:
+"Since we are configuring a dumb AP, we don't need router capabilities. In order to do so, we will disable some services:"
 
-* Connect LAN ports of the routers to each other.
+
+* Connect LAN ports of the routers to each other. (90 seconds to connect the routers) 
 * Check the new IP address of the dumb AP in the *Overview > Status > Active DHCP Leases*
 * Delete *WAN* and *WAN6* interfaces we will not use.
 * If watching the video, skip the setting up of WAN as LAN port. I believe that's not supported in the `Linksys 2500v4` router.
@@ -71,4 +74,7 @@ Since we are configuring a dumb AP, we don't need router capabilities. In order 
 
 ## Turn Both Devices into Wifi AP's
 
-* Go to *Network > Wireless*, select the 2.4 GHz band again and add an Access Point network with the desired user and password. **Make sure it is in a different channel than the mesh network**
+* Go to *Network > Wireless*, select the 2.4 GHz band again and add an Access Point network with the desired user and password, all the access points need to have the same name, in order to see all the mesh as one network.
+There is no need to put the mesh and the access points in different channels, even if the video says so.
+
+In order to see if the configuration is working you can connect the router master and slave in different locations. Connect to the master and using a power measure app, go towards the other router. You will be able to see how the power decreases while you walk away form the first router. And in the moment of the handover the power will increase,  then 
