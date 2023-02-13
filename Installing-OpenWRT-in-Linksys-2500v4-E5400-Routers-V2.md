@@ -14,9 +14,9 @@ Looking at the pcb from the top front of the device, the serial port is located 
 
 Then connect only the following:
 
-*`GND` of the router on the `GND` of the USB adapter
-*`TX` of the router on the `RX` of the router
-*`RX` of the router on the `TX` of the USB adapter
+* `GND` of the router on the `GND` of the USB adapter
+* `TX` of the router on the `RX` of the router
+* `RX` of the router on the `TX` of the USB adapter
 
 Now, start a serial session using screen or something similar:
 
@@ -44,8 +44,8 @@ Next step is to verify that we can see the bootloader. Then, we will try to stop
 
 Now, in order to install OpenWrtm, you need to follow instructions from `E5400`. Let's see them step by step:
 
-* 2.A) If windows:
-connect the serial port to windows though PuTTY ([link
+* _2.A) If windows:_
+Connect the serial port to windows though PuTTY ([link
 (https://www.putty.org))
 
 Select Serial Communication, the COM port, check at device administrator. And the bound rate. In our case it was as in the picture.
@@ -53,7 +53,8 @@ Select Serial Communication, the COM port, check at device administrator. And th
 <img width="446" alt="Captura de pantalla 2023-02-09 a les 12 51 28" src="https://user-images.githubusercontent.com/88035629/217818349-9e36d62c-5540-467d-b581-b82d51dc3bfc.png">
 
 > _As is specified in ([link](https://openwrt.org/toh/linksys/e5400)) in the serial section, the real value of the baud rate is close to 119050._
-* 2.B) If Linux
+
+* *_2.B) If Linux:_*
 Connect to UART, use LF as EOL (not (CRLF)*  
 With the `screen` command of the above, that shouldn't be an issue.
 
