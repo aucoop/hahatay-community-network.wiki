@@ -5,8 +5,16 @@ Very good Tutorial to understand and deploy mesh networks with OpenWrt: [Video](
 ### Install Dependencies for Mesh Networks
 
 * Remove package `wpad-basic-wolfssl`
+```bash
+opkg remove pad-basic-wolfssl
+```
 * Install package `wpad-mesh-openssl`
+```bash
+opkg install pad-mesh-openssl
+```
+(may be you will be asked to remove this package wpad-basic-mbedtls)
   * Please, be connected via ethermet because uninstalling/installing this package disconects wifi
+
 * Perform a reboot in order to apply changes
 
 ### Configure the Mesh
