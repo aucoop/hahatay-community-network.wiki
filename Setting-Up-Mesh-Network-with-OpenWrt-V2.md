@@ -20,17 +20,20 @@ opkg install wpad-mesh-openssl
 ### Configure the Mesh
 
 * Remove all previous APs Networks. As it can be seen in the picture, you should leave only `radio0` and `radio1`. 
+
 ![image](https://user-images.githubusercontent.com/26599092/218439004-986be7ea-c627-43f3-a5ff-8e8ed07bc44c.png)
 
 * Click on `Add` button on the `MediaTek MT76x8 802.11bgn` (usually `radio0`) in order to deploy the mesh network in the 2.4GHz band.
 
 * Select in Interface configuration/general Setup `802.11s` and Interface Configuration/Wireless Security `WPA3_SAE` encryption. Set a password and **click Save and Apply**.
+
 ![image](https://user-images.githubusercontent.com/26599092/218439239-344d2751-ae63-4ebb-b1d6-bee912926efd.png)
 ![image](https://user-images.githubusercontent.com/26599092/218439281-f43cea16-40f5-47d4-b62d-87c019967c96.png)
 
 ## Dumb Access Point Router
 
 * Go to *Interfaces > LAN* and set `DHCP Client` on the protocol. Click *Save* and *Save and Apply*.
+
 ![image](https://user-images.githubusercontent.com/26599092/218454682-d4cabf72-ba5c-411e-924e-9035f7b0e933.png)
 ![image](https://user-images.githubusercontent.com/26599092/218455330-c5aa2833-ab86-49bc-a8db-f772afcc68fc.png)
 
@@ -77,4 +80,4 @@ The recommended video deletes the unnecessary stuff, but we have skipped this st
 * Go to *Network > Wireless*, select the 2.4 GHz band again and add an Access Point network with the desired user and password, all the access points need to have the same name, in order to see all the mesh as one network.
 There is no need to put the mesh and the access points in different channels, even if the video says so.
 
-In order to see if the configuration is working you can connect the router master and slave in different locations. Connect to the master and using a power measure app, go towards the other router. You will be able to see how the power decreases while you walk away form the first router. And in the moment of the handover the power will increase, and will reach the max power when you get to the second router.
+In order to see if the configuration is working you can connect the router master and slave in different locations. Connect to the master and using a power measure app, go towards the other router. You will be able to see how the power decreases while you walk away form the first router. And in the moment of the handover the power will increase again (meaning you are now connected to the second router), and will reach the max power when you get to the second router.
