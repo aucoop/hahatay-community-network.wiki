@@ -19,9 +19,14 @@ opkg install pad-mesh-openssl
 
 ### Configure the Mesh
 
-* Remove all previous APs Networks. You should leave only `radio0` and `radio1`.
+* Remove all previous APs Networks. As it can be seen in the picture, you should leave only `radio0` and `radio1`. 
+![image](https://user-images.githubusercontent.com/26599092/218439004-986be7ea-c627-43f3-a5ff-8e8ed07bc44c.png)
+
 * Click on `Add` button on the `MediaTek MT76x8 802.11bgn` (usually `radio0`) in order to deploy the mesh network in the 2.4GHz band.
-* Select `802.11s` and `WPA3_SAE` encryption. Set a password and click Save and Apply.
+
+* Select in Interface configuration/general Setup `802.11s` and Interface Configuration/Wireless Security `WPA3_SAE` encryption. Set a password and **click Save and Apply**.
+![image](https://user-images.githubusercontent.com/26599092/218439239-344d2751-ae63-4ebb-b1d6-bee912926efd.png)
+![image](https://user-images.githubusercontent.com/26599092/218439281-f43cea16-40f5-47d4-b62d-87c019967c96.png)
 
 ## Dumb Access Point Router
 
