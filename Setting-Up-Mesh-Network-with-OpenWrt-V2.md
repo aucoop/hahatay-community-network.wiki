@@ -77,4 +77,4 @@ The recommended video deletes the unnecessary stuff, but we have skipped this st
 * Go to *Network > Wireless*, select the 2.4 GHz band again and add an Access Point network with the desired user and password, all the access points need to have the same name, in order to see all the mesh as one network.
 There is no need to put the mesh and the access points in different channels, even if the video says so.
 
-In order to see if the configuration is working you can connect the router master and slave in different locations. Connect to the master and using a power measure app, go towards the other router. You will be able to see how the power decreases while you walk away form the first router. And in the moment of the handover the power will increase,  then 
+In order to see if the configuration is working you can connect the router master and slave in different locations. Connect to the master and using a power measure app, go towards the other router. You will be able to see how the power decreases while you walk away form the first router. And in the moment of the handover the power will increase, and will reach the max power when you get to the second router.
