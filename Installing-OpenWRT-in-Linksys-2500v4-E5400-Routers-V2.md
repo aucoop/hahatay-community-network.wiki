@@ -138,7 +138,7 @@ If OpenWrt started fine, you should be able to log in via ssh:
 ssh 192.168.1.1 # No password is needed
 ```
 
-At that point, you can overwrite factory firmware and install definetelly OpenWrt using the `sysupgrade` tool. What we loaded was the *initramfs* firmware version. This version provides the Linux kernel and a bare-minimum OS (e.g., without web interface) that is loaded into the RAM memory, without write into flash memory. Be sure that you have used this image, and not others, in order to load it via TFTP. If you load other images, U-Boot will not be able to load them. The *initramfs* images can be downloaded from ... TODO
+At that point, you can overwrite factory firmware and install definetelly OpenWrt using the `sysupgrade` tool. What we loaded was the *initramfs* firmware version. This version provides the Linux kernel and a bare-minimum OS (e.g., without web interface) that is loaded into the RAM memory, without write into flash memory. Be sure that you have used this image, and not others, in order to load it via TFTP. If you load other images, U-Boot will not be able to load them. The *initramfs* images can be downloaded from ([link] (https://openwrt.org/toh/linksys/e5400)) the file (*openwrt-ramios...sysupgrade.bin*), mentioned in point 2.
 
 Now, from the TFTP server machine run:
 
@@ -158,7 +158,26 @@ sysupgrade -n -v /root/sysupgrade.bin
 
 Since this is a snapshot version, the graphical interface does not come installed by default. To do so, follow [this simple tutorial to have it running](https://openwrt.org/docs/guide-user/luci/luci.essentials).
 
-### Mesh Networks
+Connected to the router with ethernet, log in into OpenWrt via the terminal. Once inside, run the following commands:
 
-* Very good Tutorial to understand and deploy mesh networks with OpenWrt: [Video](https://www.youtube.com/watch?v=vVoZppb_FR0)
-  * **[UNTESTED]** Repo for automating steps shown in the video by using bash scripts: [Github repo](https://github.com/onemarcfifty/openwrt-mesh) 
+1. Install the required packages.
+```bash
+opkg update
+```
+```bash
+opkg install luci
+```
+2. Install the required packages to provide encryption. 
+```bash
+opkg update
+```
+```bash
+opkg install luci-ssl
+```
+```bash
+/etc/init.d/uhttpd restart
+```
+
+Open your usual explorer and you will be able to login into the router via the Luci interface. Once you put the password, the interface will look like this:
+<img width="700" alt="image" src="https://user-images.githubusercontent.com/26599092/218819631-ce0983ba-0ac5-4e12-b831-8d68874b1007.png">
+
