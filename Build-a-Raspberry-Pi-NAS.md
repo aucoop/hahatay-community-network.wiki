@@ -4,7 +4,7 @@ Reference video: _How to build a Raspberry Pi NAS_ ([Video](https://www.youtube.
 * Raspberry Pi (ours Pi 3B+, with USB 2.0)
 * MicroSD
 * Hard Disks to make the NAS
-
+* Ethernet cable (optional)
 > We used HDD Disks that needed an external power source because the Raspberry only can provide 1.2 A, and we needed more. We used a Dell docker to connect the disks. 
 ## Download Raspberry Pi Imager
 1. Open the App and select the Choose OS
@@ -37,6 +37,7 @@ sudo apt update && sudo apt upgrade
 This command updates the repositories and installs all the available updated.
 ## Install OpenMediaVault
 This will be the NAS software.
+We recommend to do the installation connected to the router with an Ethernet cable. We did it first with wifi and the installation was cut in the middle of the process due to connection loss.
 
 The installation process demands sudo utilization.
 To download and execute the script you can use either wget or curl, feel free to use what you prefer!
@@ -49,5 +50,5 @@ _curl script_
 ```bash
 sudo curl -sSL https://github.com/OpenMediaVault-Plugin-Developers/installScript/raw/master/install | sudo bash
 ```
-
+Once the installation is over, you can open your usual web browser and log in into the IP address. You will see the interface of OpenMediaVault
 
