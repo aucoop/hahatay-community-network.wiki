@@ -32,8 +32,22 @@ If everything is correct the terminal will ask you _(...)Are you sure you want t
 Once you have put the password you will be logged in!
 To make sure everything is updated, we can run:
 ```bash
-sudo apt update && apt upgrade
+sudo apt update && sudo apt upgrade
 ```
 This command updates the repositories and installs all the available updated.
+## Install OpenMediaVault
+This will be the NAS software.
+
+The installation process demands sudo utilization.
+To download and execute the script you can use either wget or curl, feel free to use what you prefer!
+
+_wget script_
+```bash
+sudo wget -O - https://github.com/OpenMediaVault-Plugin-Developers/installScript/raw/master/install | sudo bash
+```
+_curl script_
+```bash
+sudo curl -sSL https://github.com/OpenMediaVault-Plugin-Developers/installScript/raw/master/install | sudo bash
+```
 
 
