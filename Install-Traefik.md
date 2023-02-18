@@ -7,7 +7,6 @@ The steps to have traefik working are the following:
 * Create the `data/` directory
 
   ```source
-  cd ../traefik
   mkdir data
   cd data
   ```
