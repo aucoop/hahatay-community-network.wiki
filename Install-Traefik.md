@@ -7,8 +7,8 @@ The steps to have traefik working are the following:
 * Create the `data/` directory
 
   ```source
-  mkdir data
-  cd data
+mkdir data
+cd data
   ```
 
 * Create the `acme.json` file where the certificates will be stored.
@@ -18,13 +18,19 @@ The steps to have traefik working are the following:
   chmod 600 acme.json
   ```
 
-* Create the `config.yml` file where the configuration will be stored.
+* Create a `config.yml`file that will filled in by traefik later.
 
   ```source
   touch config.yml
   ```
 
-* Create the `traefik.yml` and compy the following content:
+* Create the `traefik.yml` file where the configuration will be stored.
+
+  ```source
+  touch traefik.yml
+  ```
+
+* Edit the `traefik.yml` and compy the following content:
 
   ```yaml
   api:
