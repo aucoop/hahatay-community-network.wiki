@@ -6,10 +6,11 @@ The steps to have traefik working are the following:
 
 * Create the `data/` directory
 
-  ```source
+```
+source
 mkdir data
 cd data
-  ```
+```
 
 * Create the `acme.json` file where the certificates will be stored.
 
