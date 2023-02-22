@@ -54,7 +54,7 @@ The firewall rule should look like the following:
 ![image](https://user-images.githubusercontent.com/42917235/218449656-eaa0ef72-9339-433e-bfbf-a88c452c38b4.png)
 
 
-Finally, reboot the router by heading to `System` > `Reboot`
+Afterwards, save and apply all the changes. Finally, reboot the router by heading to `System` > `Reboot`
 
 
 
