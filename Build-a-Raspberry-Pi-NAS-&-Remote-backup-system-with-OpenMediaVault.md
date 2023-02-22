@@ -62,13 +62,25 @@ The main steps to follow are:
 1. Basic configuration
 - Go to, User settings/Change Password --> change the password
 2.  Add a USB hard drive
-- Go to, Storage/Disks --> you should see the SD card and the connected Hard Drives.
+- Go to, Storage/Disks --> you should see the SD card and the connected Hard Drives.To make sure everything later will run correctly, wipe the disks.
+
 When we got to this point we had two problems, here explained and solved:
 > We had a special situation, **the RaspberryPi 3+, is only able to provide 1.2A to the 4 USB ports,**  our disks were too demanding, and therefore, the Raspberry was not able to power them and we could not see them in the OpenMediaVault interface. We solved this problem connecting the disk to a dock station. and the dock station that is powered independently to the RaspBerry Pi. If your disks don't need more than 1.2A you should be save!
 
 > The other problem we had was that we thought the Raspberry Pi could be connected to the power through a USB port on the PC, but when we connected it that way, we had problems. In the end, the most reliable way we found was to connect it directly to the power using a USB power adapter.
 
 > The third situation we had was that when the disks were mounted, we couldn't see them in the Storage/Shared Folder dropdown menu. This issue was solved with clearing the cache of the web browser that we were using.
-- Go to, Storage/File Systems --> Mount the disks using the (+) symbol, type EXT4, select the device. If you cannot see the disks in the dropdown menu, check the "special situations" that were commented before.
--In, Storage/File Systems
+- Go to, Storage/File Systems --> Mount the disks using the (+) symbol, type EXT4, select the device. If you cannot see the disks in the dropdown menu, check the "special situations" that were commented before. 
+-In, Storage/File Systems --> Mount the existing disks using the play button and then select the file system.
+3. Create a Shared Folder
+- Go to Storage/Shared Folders --> press (+), name the folder as you wish, link it to a file system (the hardware were it will be stored) and the relative path. You can set the permission as you like, add new users, and try different permissions!
+4. Enabling NFS or SMB
+- Go to, Services/SMB/CIFS/Settings --> enable and save 
+- Go to, Services/SMB/CIFS/Shares --> click (+) Select a shared folder, tick the "Browseable" box if you want the folder and below subfolders to be shared.
+- Go to, Services/NFS/Settings --> enable and save 
+- Go to, Services/NFS/Shares --> click (+) Select a shared folder, set the IP address of the Clients allowed to mount the file system. Set the privilege.
 
+With this done, you should be able to enter to your NAS with your Windows, Mac or Linux connected to the network.
+
+After achieving this, we wanted to create a backup system for our folders.
+In order to do this we followed the next video. ([link](https://www.youtube.com/watch?v=Tz8WpzsMXsQ))
