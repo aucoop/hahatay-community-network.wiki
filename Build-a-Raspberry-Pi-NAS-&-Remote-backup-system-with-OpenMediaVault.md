@@ -51,6 +51,7 @@ _curl script_
 sudo curl -sSL https://github.com/OpenMediaVault-Plugin-Developers/installScript/raw/master/install | sudo bash
 ```
 Once the installation is over, you can open your usual web browser and log in into the IP address. You will see the interface of OpenMediaVault
+
 _(Installation in debian)_
 ## Open Media Vault
 From the reference video, ([link](https://www.youtube.com/watch?v=gyMpI8csWis)) minute 9:02,
