@@ -82,5 +82,6 @@ When we got to this point we had two problems, here explained and solved:
 
 With this done, you should be able to enter to your NAS with your Windows, Mac or Linux connected to the network.
 
+## Remote Sync OpenMediaVault
 After achieving this, we wanted to create a backup system for our folders.
 In order to do this we followed the next video. ([link](https://www.youtube.com/watch?v=Tz8WpzsMXsQ))
