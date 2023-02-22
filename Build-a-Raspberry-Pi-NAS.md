@@ -56,6 +56,8 @@ Once the installation is over, you can open your usual web browser and log in in
 From the reference video, ([link](https://www.youtube.com/watch?v=gyMpI8csWis)) minute 9:02,
 The YouTube video uses a OpenMediaVault version older than the one we used, ours was the 6th. The interface changes a little bit but we were able to follow the steps without major problems.
 
+**For every 1 or 2 changes, click the option of Save and Apply to set the changes!!** The changes will not be made even if you press the button "save", so press "save" and when the disclaimer yellow that indicates "Pending configuration changes" press the tick icon.
+
 The main steps to follow are:
 1. Basic configuration
 - Go to, User settings/Change Password --> change the password
@@ -68,4 +70,5 @@ When we got to this point we had two problems, here explained and solved:
 
 > The third situation we had was that when the disks were mounted, we couldn't see them in the Storage/Shared Folder dropdown menu. This issue was solved with clearing the cache of the web browser that we were using.
 - Go to, Storage/File Systems --> Mount the disks using the (+) symbol, type EXT4, select the device. If you cannot see the disks in the dropdown menu, check the "special situations" that were commented before.
+-In, Storage/File Systems
 
