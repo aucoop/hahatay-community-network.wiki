@@ -52,3 +52,18 @@ sudo curl -sSL https://github.com/OpenMediaVault-Plugin-Developers/installScript
 ```
 Once the installation is over, you can open your usual web browser and log in into the IP address. You will see the interface of OpenMediaVault
 
+##Open Media Vault
+From the reference video, ([link](https://www.youtube.com/watch?v=gyMpI8csWis)) minute 9:02,
+The YouTube video uses a OpenMediaVault version older than the one we used, ours was the 6th. The interface changes a little bit but we were able to follow the steps without major problems.
+
+The main steps to follow are:
+1. Basic configuration
+- Go to, User settings/Change Password --> change the password
+2.  Add a USB hard drive
+- Go to, Storage/Disks --> you should see the SD card and the connected Hard Drives.
+When we got to this point we had two problems, here explained and solved:
+> We had a special situation, **the RaspberryPi 3+, is only able to provide 1.2A to the 4 USB ports,**  our disks were too demanding, and therefore, the Raspberry was not able to power them and we could not see them in the OpenMediaVault interface. We solved this problem connecting the disk to a dock station. and the dock station that is powered independently to the RaspBerry Pi. If your disks don't need more than 1.2A you should be save!
+> The other problem we had was that we thought the Raspberry Pi could be connected to the power through a USB port on the PC, but when we connected it that way, we had problems. In the end, the most reliable way we found was to connect it directly to the power using a USB power adapter.
+> The third situation we had was that when the disks were mounted, we couldn't see them in the Storage/Shared Folder dropdown menu. This issue was solved with clearing the cache of the web browser that we were using.
+- Go to, Storage/File Systems --> Mount the disks using the (+) symbol, type EXT4, select the device. If you cannot see the disks in the dropdown menu, check the "special situations" that were commented before.
+
