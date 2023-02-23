@@ -7,7 +7,7 @@ Long story short, we would like all the traffic from the community network to us
 1. Go to `Network` > `Interfaces` > `WAN`.
 2. Click `Edit`.
 3. Select the `Advanced Settings` tab and uncheck `Use DNS servers advertised by peer`.
-4. In the box below, enter the Local DNS Servers `192.168.10.2` and `192.168.10.3.
+4. In the box below, enter the Local DNS Servers `192.168.10.2` and `192.168.10.3`.
 5. Click the `Save` button.
 
 ![image](https://user-images.githubusercontent.com/42917235/218449522-d61efd2c-a9ad-42a4-b303-32618c005734.png)
