@@ -52,7 +52,23 @@ sudo curl -sSL https://github.com/OpenMediaVault-Plugin-Developers/installScript
 ```
 Once the installation is over, you can open your usual web browser and log in into the IP address. You will see the interface of OpenMediaVault
 
-_(Installation in debian)_
+## Installation in Debian 11
+To perform the installation of OMV on a blank Debian OS, we followed the commands mentioned in ([link](https://forum.openmediavault.org/index.php?thread/39490-install-omv6-on-debian-11-bullseye/)).
+
+```bash
+cat <<EOF >> /etc/apt/sources.list.d/openmediavault.list
+deb http://packages.openmediavault.org/public shaitan main
+# deb http://downloads.sourceforge.net/project/openmediavault/packages shaitan main
+## Uncomment the following line to add software from the proposed repository.
+# deb http://packages.openmediavault.org/public shaitan-proposed main
+# deb http://downloads.sourceforge.net/project/openmediavault/packages shaitan-proposed main
+## This software is not part of OpenMediaVault, but is offered by third-party
+## developers as a service to OpenMediaVault users.
+# deb http://packages.openmediavault.org/public shaitan partner
+# deb http://downloads.sourceforge.net/project/openmediavault/packages shaitan partner
+EOF
+```
+
 ## Open Media Vault
 From the reference video, ([link](https://www.youtube.com/watch?v=gyMpI8csWis)) minute 9:02,
 The YouTube video uses a OpenMediaVault version older than the one we used, ours was the 6th. The interface changes a little bit but we were able to follow the steps without major problems.
