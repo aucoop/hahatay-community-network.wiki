@@ -1,7 +1,7 @@
 Visit this link to get to the documentation for [OpenWRT Xiaomi 100MB](https://openwrt.org/inbox/toh/xiaomi/r4ac), and this link for going to the [Repo Exploit OpenWRT](https://github.com/acecilia/OpenWRTInvasion)
 
 ```bash
-git clone https://github.com/acecilia/OpenWRTInvasion.git
+git clone [Repo Exploit OpenWRT](https://github.com/acecilia/OpenWRTInvasion)
 ```
 
 > **IMPORTANT**: Connect through Ethernet, as OpenWRT installation will disable WiFi per default
@@ -13,7 +13,11 @@ git clone https://github.com/acecilia/OpenWRTInvasion.git
 Make sure router is in default state (after configuring it initially). I followed this manual here https://manuals.plus/xiaomi/router-4a-gigabit-edition-manual. Make sure router is using default IP 192.168.31.1. I stetted up region as Spain because Senegal was not available, and you also need to accept Terms and Conditions (as always).
 
 # Setting up your environment
+
+To set up the environment be sure to be in the directory where you have cloned OpenWRT exploit, then proceed as follows:
+
 ```
+cd OpenWRTInvasion/
 virtualenv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
