@@ -1,22 +1,22 @@
 Login ssh into server:
 
-```
-ssh user@IP_ADDRESS
+Install wireguard:
+
+```bash
+sudo apt install wireguard
 ```
 
-Wireguard conf file `wg0.conf`:
+Move into the `wireguard` directory:
 
 ```bash
 sudo su
-apt install wireguard
+cd /etc/wireguard
 ```
 
-```bash
-sudo mkdir /etc/wireguard
-```
+Copy the Wireguard config file into a `wg0.conf` file. To do so, run the following command with your proper wireguard conf file:
 
 ```bash
-sudo echo "
+echo "
 [Interface]  
 PrivateKey = XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 Address = 10.0.0.7/24
@@ -31,9 +31,7 @@ PersistentKeepalive = 25
 Endpoint = wg.server.com:51820" > /etc/wireguard/wg0.conf
 ```
 
-```bash
-sudo apt install wireguard
-```
+Now, enable the wireguard interface `wg0`, so the server can connect to the VPN.
 
 ```bash
 sudo wg-quick up wg0
