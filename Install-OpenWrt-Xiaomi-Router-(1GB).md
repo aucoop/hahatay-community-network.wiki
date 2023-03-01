@@ -40,7 +40,7 @@ Make sure is snapshot image and not initramfs
 
 
 
-
+-------
 
 Visit this link to get to the documentation for [OpenWRT Xiaomi 1GB](https://openwrt.org/inbox/toh/xiaomi/xiaomi_mi_router_4a_gigabit_edition), and this link for going to the [Repo Exploit OpenWRT](https://github.com/acecilia/OpenWRTInvasion)
 
