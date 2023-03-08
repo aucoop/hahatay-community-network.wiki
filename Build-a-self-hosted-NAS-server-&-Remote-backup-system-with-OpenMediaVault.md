@@ -94,11 +94,11 @@ omv-confdbadm populate
 cat /etc/issue
 ```
 
-If you would like to use plugins such as mergerfs you will need to install the omv-extras, since unlike the installation described for raspbian, this installation in debian does not include it, note that this is only for omv6. To do so, as mentioned in ([link] https://wiki.omv-extras.org/), run the following command:
+If you would like to use plugins such as mergerfs you will need to install the omv-extras, since unlike the installation described for raspbian, this installation in debian does not include it, note that this is only for omv6. To do so, as mentioned in ([omv-extras wiki]( https://wiki.omv-extras.org/)), run the following command:
 
-'''bash
+```bash
 sudo wget -O - https://github.com/OpenMediaVault-Plugin-Developers/packages/raw/master/install | sudo bash
-'''
+```
 
 ## Open Media Vault
 From the reference video, ([link](https://www.youtube.com/watch?v=gyMpI8csWis)) minute 9:02,
