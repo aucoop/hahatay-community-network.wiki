@@ -45,7 +45,7 @@ Next step is to verify that we can see the bootloader. Then, we will try to stop
 Now, in order to install OpenWrtm, you need to follow instructions from `E5400`. Let's see them step by step:
 
 * _2.A) If windows:_
-Connect the serial port to windows though PuTTY ([link
+Connect the serial port to windows though PuTTY ([link]
 (https://www.putty.org))
 
 Select Serial Communication, the COM port, check at device administrator. And the bound rate. In our case it was as in the picture.
