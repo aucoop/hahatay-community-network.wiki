@@ -4,7 +4,7 @@ Very good Tutorial to understand and deploy mesh networks with OpenWrt: [Video](
 ## Master Node Router
 ### Install Dependencies for Mesh Networks
 
-* Remove package `wpad-basic-wolfssl`
+* Remove package your current basic ssl package. In our case, it was `wpad-basic-wolfssl`. If it is not the package it is installed in your current version, try to install the wpad package and it will raise a compatibility issue with the one you need to uninstall.
 ```bash
 opkg remove pad-basic-wolfssl
 ```
@@ -12,8 +12,8 @@ opkg remove pad-basic-wolfssl
 ```bash
 opkg install wpad-mesh-openssl
 ```
-(may be you will be asked to remove this package wpad-basic-mbedtls)
-  * Please, be connected via ethermet because uninstalling/installing this package disconects wifi
+
+  * Please, be connected via ethermet because uninstalling/installing this package disconnects Wifi
 
 * Perform a reboot in order to apply changes
 
