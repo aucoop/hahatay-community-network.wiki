@@ -7,4 +7,4 @@ This has been tested and validated using two instances of pihole running both in
 
 Another goal, also, was to overcome the _Maximum number of concurrent DNS queries reached (max:150)_ error, coming mostly from routers of the community network. Having two piholes might help two split the DNS queries in two instances, but might be not enough.
 
-Follow [this guide](https://discourse.pi-hole.net/t/resolved-maximum-number-of-concurrent-dns-queries-reached/60970/2) to increase max DNS forward limit and the minimum time-to-live settings for cached lookups. This seems to solve the warning.
+Follow [this post](https://discourse.pi-hole.net/t/resolved-maximum-number-of-concurrent-dns-queries-reached/60970/2) to increase max DNS forward limit and the minimum time-to-live settings for cached lookups. This seems to solve the warning.
