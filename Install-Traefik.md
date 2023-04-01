@@ -75,4 +75,12 @@ The steps to have traefik working are the following:
       - CF_API_KEY=${CLOUDFARE_API_KEY}
   ```
 
-You can check if everything went fine by checking the logs (`docker logs traefik --follow`) or by checking the dashboard traefik.intranet-hahatay.org and see the connection secure green lock.
+Make sure you create an external network by typing:
+
+```
+docker network create proxy
+```
+
+Spin the docker container and check if everything went fine by checking the logs (`docker logs traefik --follow`) or by checking the dashboard traefik.intranet-hahatay.org and see the connection secure green lock.
+
+
