@@ -44,3 +44,18 @@ Creating this simlink solves the error:
 ```bash
 ln -s /usr/bin/resolvectl /usr/local/bin/resolvconf
 ```
+
+### Starting a VPN Client Automatically
+
+[_Source_](https://techoverflow.net/2021/07/02/how-to-autostart-wireguard-using-systemd-wg-quick/)
+
+If you’ve added a wg-quick config, e.g. /etc/wireguard/wg0.conf, you can enable autostarting it on system boot using systemd:
+
+```
+sudo systemctl enable --now wg-quick@wg0
+```
+
+If you have started Wireguard with this config manually before, you need to shut it down first or systemd will not be able to start it !
+
+
+
