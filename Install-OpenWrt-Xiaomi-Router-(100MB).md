@@ -9,7 +9,7 @@ git clone [Repo Exploit OpenWRT](https://github.com/acecilia/OpenWRTInvasion)
 > **IMPORTANT**: Make sure the snapshot used to update the firmware is image and not initramfs. You will be able to see that by getting into the Xiaomi 
 
 
-# Setting up default configuration of router
+## Setting up default configuration of router
 Make sure router is in default state (after configuring it initially). I followed this manual here https://manuals.plus/xiaomi/router-4a-gigabit-edition-manual. Make sure router is using default IP 192.168.31.1. I stetted up region as Spain because Senegal was not available, and you also need to accept Terms and Conditions (as always).
 
 # Setting up your environment
@@ -30,7 +30,7 @@ pip3 install -r requirements.txt --default-timeout=100
 ```
 
 
-# Running the exploit and accessing the router
+## Running the exploit and accessing the router
 
 When I ran the exploit, the prompts were different as per other users in Github. For example, I was not asked for the Stok value, but only the IP.
 
@@ -43,7 +43,7 @@ Easiest way to get into the server will be:
 telnet 192.168.31.1
 ```
 
-# Installing new firmware
+## Installing new firmware
 
 Download the firmware version for that Router model. 
  
@@ -65,7 +65,7 @@ Install and reboot
 mtd -r write /tmp/sysupgrade.bin OS1
 ```
 
-# Get through SSH to router and install LuCI
+## Get through SSH to router and install LuCI
 
 ```
 ssh root@192.168.1.1
