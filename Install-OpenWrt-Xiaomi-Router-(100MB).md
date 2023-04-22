@@ -12,7 +12,7 @@ git clone [Repo Exploit OpenWRT](https://github.com/acecilia/OpenWRTInvasion)
 ## Setting up default configuration of router
 Make sure router is in default state (after configuring it initially). I followed this manual here https://manuals.plus/xiaomi/router-4a-gigabit-edition-manual. Make sure router is using default IP 192.168.31.1. I stetted up region as Spain because Senegal was not available, and you also need to accept Terms and Conditions (as always).
 
-# Setting up your environment
+## Setting up your environment
 
 To set up the environment be sure to be in the directory where you have cloned OpenWRT exploit, then proceed as follows:
 
