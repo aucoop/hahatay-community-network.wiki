@@ -7,7 +7,7 @@ Long story short, we would like all the traffic from the community network to us
 1. Go to `Network` > `Interfaces` > `WAN`.
 2. Click `Edit`.
 3. Select the `Advanced Settings` tab and uncheck `Use DNS servers advertised by peer`.
-4. In the box below, enter the Local DNS Servers `192.168.10.2` and `192.168.10.3`.
+4. In the box below, enter the Local DNS Servers `192.168.10.4` and `192.168.10.5`.
 5. Click the `Save` button.
 
 ![image](https://user-images.githubusercontent.com/42917235/218449522-d61efd2c-a9ad-42a4-b303-32618c005734.png)
@@ -16,7 +16,7 @@ Long story short, we would like all the traffic from the community network to us
 ### Set Up LAN
 
 1. Go to `Network` > `Interfaces` > `LAN`
-2. Under `DHCP Server`, go to `Advanced Options` and set `DHCP-Options` to `6,192.168.10.2,192.168.10.3`.
+2. Under `DHCP Server`, go to `Advanced Options` and set `DHCP-Options` to `6,192.168.10.4,192.168.10.5`.
     * *This advertises different DNS servers to clients. This is what the DHCP server will advertise as NameServer to the hosts (clients). If you don't use it, the router itself will be advertised and will cache and forward the queries to the upstream NameServers.*
 3. Click the `Save` button.
 
