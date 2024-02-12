@@ -23,5 +23,5 @@ Go to `Network` > `Routing` and add the necessary IPs.
 Select the WDS (Transparent Bridge Mode). This allows the PtP link act as a super long Ethernet cord essentially.
 ![image](https://github.com/aucoop/hahatay-community-network/assets/79020335/7e5e893e-2c3c-46ee-992d-251f6835e6ae)
 
-For more details see: [link](https://github.com/aucoop/hahatay-community-network/wiki/How-to-set-up-an-antenna-for-the-first-time%3F)
+For more details see: [How to set up an antenna for the first](https://github.com/aucoop/hahatay-community-network/wiki/How-to-set-up-an-antenna-for-the-first-time%3F)
 
