@@ -19,7 +19,7 @@ Go to `Network` > `Routing` and add the necessary IPs.
 
 ![image](https://user-images.githubusercontent.com/42917235/219714237-9c54295f-ef2e-4049-8115-094db45f5c22.png)
 
-## Enabling Traffic forwarding the LiteBeam antennas
+## If you are using LiteBeam antennas
 Select the WDS (Transparent Bridge Mode). This allows the PtP link act as a super long Ethernet cord essentially.
 ![image](https://github.com/aucoop/hahatay-community-network/assets/79020335/7e5e893e-2c3c-46ee-992d-251f6835e6ae)
 
