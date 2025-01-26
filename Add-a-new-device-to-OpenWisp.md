@@ -13,10 +13,10 @@ Under the localhost we write the following:
 192.168.10.155 openwisp.gandiol.hahatay.network
 ```
 
-\> \[\!Note\]  
-\> This was our half-baked solution but ideally we should find why the master router is not giving the others the dns.  
-\> \[\!IMPORTANT\]  
-\> After this step, it would be safe to double check if now the router reaches the domain. If not, a reboot may be needed.
+> [!Note]  
+> This was our half-baked solution but ideally we should find why the master router is not giving the others the dns.  
+> [!IMPORTANT]  
+> After this step, it would be safe to double check if now the router reaches the domain. If not, a reboot may be needed.
 
 The following step is to check if the router has any openwisp package installed.
 
@@ -60,8 +60,8 @@ Finally, we activate the agent.
 /etc/init.d/openwisp-config restart
 ```
 
-\> \[\!IMPORTANT\]  
-\> Depending on the version of openwisp, it may be *openwisp\_config*.
+> [!IMPORTANT]  
+> Depending on the version of openwisp, it may be *openwisp\_config*.
 
 If everything has worked out correctly, we may now see the device in our openwisp. If something is not working we can check what is happening.
 
