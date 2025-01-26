@@ -14,7 +14,8 @@ Under the localhost we write the following:
 ```
 
 > [!Note]  
-> This was our half-baked solution but ideally we should find why the master router is not giving the others the dns.  
+> This was our half-baked solution but ideally we should find why the master router is not giving the others the DNS. 
+ 
 > [!IMPORTANT]  
 > After this step, it would be safe to double check if now the router reaches the domain. If not, a reboot may be needed.
 
