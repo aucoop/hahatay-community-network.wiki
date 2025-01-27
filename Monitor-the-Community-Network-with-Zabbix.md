@@ -12,7 +12,7 @@ Video reference:
 Monitoring OpenWrt devices and Linux Servers and apply discovery rules, so zabbix discovers network equipment automatically:
 
 Video reference:
-* (Zabbix - Monitoring and Alerting with [@AwesomeOpenSource](https://www.youtube.com/channel/UCwFpzG5MK5Shg_ncAhrgr9g)
+* Zabbix - Monitoring and Alerting with [@AwesomeOpenSource](https://www.youtube.com/channel/UCwFpzG5MK5Shg_ncAhrgr9g)
 
 ### Add Servers that host Docker containers
 
