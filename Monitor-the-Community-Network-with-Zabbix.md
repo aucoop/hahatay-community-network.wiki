@@ -1,18 +1,20 @@
-## Zabbix installation
+## Zabbix installation using docker
 
 Run the docker-compose that suits you better: https://github.com/zabbix/zabbix-docker.git. In our case, running the ubuntu-mysql version.
 
 Video reference:
 * [Zabbix - Open Source, Self Hosted Server, Network, and Device monitoring system with power!](https://www.youtube.com/watch?v=ec2G1PeLS5k)
 
-## Network Devices
+## Add hosts to Zabbix
+
+### Add OpenWrt Network Devices
 
 Monitoring OpenWrt devices and Linux Servers and apply discovery rules, so zabbix discovers network equipment automatically:
 
 Video reference:
 * (Zabbix - Monitoring and Alerting with [@AwesomeOpenSource](https://www.youtube.com/channel/UCwFpzG5MK5Shg_ncAhrgr9g)
 
-## Servers that host Docker containers
+### Add Servers that host Docker containers
 
 Requisites:
 
