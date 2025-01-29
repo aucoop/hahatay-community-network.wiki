@@ -47,7 +47,7 @@ We can erase its content and write the following instead (this was what we neede
 config controller 'http'
         option url 'https://openwisp.gandiol.hahatay.network'
 	option verify_ssl '0'
-    	option shared_secret 'VpXeOjfel7CIxkOuceX33cz1oRojyqDA'
+    	option shared_secret '_shared-secret-of-the-organization_'
     	option management_interface 'eth0.2'
 	option uuid ''
     	option key ''
