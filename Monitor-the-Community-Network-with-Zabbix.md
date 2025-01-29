@@ -72,3 +72,10 @@ Steps
 
 ![Telegram5](https://github.com/user-attachments/assets/b158be4a-6ac5-477c-9ce8-cef5308a01f0)
 
+## Upgrades to Telegram Notifications
+
+### Modify the message Template
+We have a default message but we can modify it and adjust it to our necessities by going to **Alerts** -> **Media Types** -> **Telegram** -> **Message Tempaltes** and edit the **Problem** and **Problem recovery** templates. We also can remove the messages we do not want.
+
+<img width="417" alt="image" src="https://github.com/user-attachments/assets/60078b26-0765-40f6-810c-2976bb386097" />
+
