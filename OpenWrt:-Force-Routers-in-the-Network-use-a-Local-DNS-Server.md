@@ -31,6 +31,9 @@ Long story short, we would like all the traffic from the community network to us
 
 ![image](https://user-images.githubusercontent.com/42917235/218449576-f9e4f71e-e856-448d-b455-8f3ddcad195d.png)
 
+Make sure IPv6 is also configured. In modern devices, IPv6 DNS anouncements via DHCP take precedence before IPv4 ones.
+
+<img width="1038" height="905" alt="image" src="https://github.com/user-attachments/assets/b1c1ce6c-b9f7-4af2-849f-20ef0b4f7367" />
 
 ### Set Up Firewall
 
