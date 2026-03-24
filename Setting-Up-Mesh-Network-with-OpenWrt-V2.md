@@ -1,21 +1,17 @@
 Very good Tutorial to understand and deploy mesh networks with OpenWrt: [Video](https://www.youtube.com/watch?v=vVoZppb_FR0). Very recommended to understand what is a mesh network and how to deploy them.
   * **[UNTESTED]** Repo for automating steps shown in the video by using bash scripts: [Github repo](https://github.com/onemarcfifty/openwrt-mesh) 
 
+Version: 25 stable.
+
 ## Master Node Router
 ### Install Dependencies for Mesh Networks
-
-* Remove package your current basic ssl package. In our case, it was `wpad-basic-wolfssl`. If it is not the package it is installed in your current version, try to install the wpad package and it will raise a compatibility issue with the one you need to uninstall.
-
-```bash
-apk del pad-basic-wolfssl
-```
 
 * Install package `wpad-mesh-openssl`
 ```bash
 opkg install wpad-mesh-openssl
 ```
 
-  * Please, be connected via ethermet because uninstalling/installing this package disconnects Wifi
+* Please, be connected via ethermet because uninstalling/installing this package disconnects Wifi
 
 * Perform a reboot in order to apply changes
 
